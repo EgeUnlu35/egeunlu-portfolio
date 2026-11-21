@@ -27,12 +27,6 @@ const projects = [
     tags: ["Platform", "Jobs", "Career"],
     href: "https://iytekariyer.com",
   },
-  {
-    title: "Aiolos",
-    description: "Wind turbine control dashboard for monitoring and managing turbine performance in real time.",
-    tags: ["Dashboard", "Real-time", "Energy"],
-    href: "https://aiolos.app",
-  },
 ]
 
 const jsonLd = {
@@ -75,13 +69,15 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       
-    <main className="min-h-screen flex items-center justify-center px-6 py-12">
+    <main className="min-h-screen flex items-center justify-center px-6 py-12 lg:py-0">
       <div className="w-full max-w-5xl grid grid-cols-1 lg:grid-cols-[280px_1fr] gap-12 lg:gap-16">
-        <aside className="flex justify-center lg:justify-start">
+        {/* On desktop the profile stays pinned, vertically centered, while the projects column scrolls past it.
+            The overflow only matters on very short screens; the side padding keeps the avatar ring and hover effects from being clipped. */}
+        <aside className="flex justify-center lg:justify-start lg:sticky lg:top-0 lg:self-start lg:h-screen lg:items-center lg:py-12 lg:-mx-3 lg:px-3 lg:overflow-y-auto">
           <ProfileSidebar />
         </aside>
 
-        <section className="flex flex-col gap-8">
+        <section className="flex flex-col gap-8 lg:py-12">
           <div>
             <h2
               className="text-xs font-mono uppercase tracking-widest text-muted-foreground mb-4 animate-fade-up"
