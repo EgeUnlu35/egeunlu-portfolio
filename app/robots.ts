@@ -1,13 +1,14 @@
 import { MetadataRoute } from 'next'
 
 export default function robots(): MetadataRoute.Robots {
-  const baseUrl = 'https://egeunlu.dev' // Update with your actual domain
+  const baseUrl = 'https://egeunlu.dev'
 
   return {
     rules: {
       userAgent: '*',
       allow: '/',
-      disallow: '/private/',
+      // /api/ only holds the view counter, nothing worth indexing
+      disallow: '/api/',
     },
     sitemap: `${baseUrl}/sitemap.xml`,
   }

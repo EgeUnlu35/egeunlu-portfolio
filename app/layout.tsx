@@ -15,10 +15,14 @@ export const viewport: Viewport = {
 }
 
 export const metadata: Metadata = {
-  title: 'Ege Ünlü - Founder & Software Developer',
-  description: 'Founder and software developer with a Computer Engineering degree from İzmir Institute of Technology. I specialize in UI/UX Design and build scalable websites, dashboards, and mobile apps using React, Next.js, and TypeScript.',
+  title: {
+    default: 'Ege Ünlü - Founder & Software Developer',
+    template: '%s | Ege Ünlü',
+  },
+  description: 'Ege Ünlü (Ege Unlu) is a founder and software developer, an IZTECH Computer Engineering graduate who builds websites, dashboards, and mobile apps.',
   keywords: [
     'Ege Ünlü',
+    'Ege Unlu',
     'Software Developer',
     'Founder',
     'Frontend Developer',
@@ -42,33 +46,26 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
-  metadataBase: new URL('https://egeunlu.dev'), // Update this with your actual domain
+  metadataBase: new URL('https://egeunlu.dev'),
   alternates: {
     canonical: '/',
   },
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://egeunlu.dev', // Update this with your actual domain
-    siteName: 'Ege Ünlü Portfolio',
+    url: 'https://egeunlu.dev',
+    siteName: 'Ege Ünlü',
     title: 'Ege Ünlü - Founder & Software Developer',
-    description: 'Founder and software developer, Computer Engineering graduate of İzmir Institute of Technology. Building scalable web and mobile apps with React, Next.js, and TypeScript.',
-    images: [
-      {
-        url: 'https://avatars.githubusercontent.com/u/123566485?v=4',
-        width: 460,
-        height: 460,
-        alt: 'Ege Ünlü - Founder & Software Developer',
-      },
-    ],
+    description: 'Founder and software developer. I build websites, dashboards, and mobile apps with React, Next.js, and TypeScript.',
+    // images come from app/opengraph-image.tsx
   },
   twitter: {
     card: 'summary_large_image',
     site: '@egeunluu',
     creator: '@egeunluu',
     title: 'Ege Ünlü - Founder & Software Developer',
-    description: 'Founder and software developer, Computer Engineering graduate of İzmir Institute of Technology. Building scalable web and mobile apps with React, Next.js, and TypeScript.',
-    images: ['https://avatars.githubusercontent.com/u/123566485?v=4'],
+    description: 'Founder and software developer. I build websites, dashboards, and mobile apps with React, Next.js, and TypeScript.',
+    // images come from app/twitter-image.tsx
   },
   robots: {
     index: true,

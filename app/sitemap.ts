@@ -1,14 +1,19 @@
 import { MetadataRoute } from 'next'
+import { SITE_URL, projects } from '@/lib/projects'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://egeunlu.dev' // Update with your actual domain
-
   return [
     {
-      url: baseUrl,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
+      url: SITE_URL,
+      lastModified: '2026-11-21',
+      changeFrequency: 'monthly',
       priority: 1,
     },
+    ...projects.map((p) => ({
+      url: `${SITE_URL}/projects/${p.slug}`,
+      lastModified: p.updated,
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    })),
   ]
 }
