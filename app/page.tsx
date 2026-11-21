@@ -1,12 +1,25 @@
 import { ProfileSidebar } from "@/components/profile-sidebar"
 import { ProjectCard } from "@/components/project-card"
+import { GithubStats } from "@/components/github-stats"
 
 const projects = [
   {
-    title: "Aiolos",
-    description: "Wind turbine control dashboard for monitoring and managing turbine performance in real time.",
-    tags: ["Dashboard", "Real-time", "Energy"],
-    href: "https://aiolos.app",
+    title: "PetekMind",
+    description: "Private AI that runs on your own computer and works from your phone and laptop. No cloud, no tracking.",
+    tags: ["AI", "Privacy", "Cross-platform"],
+    href: "https://petekmind.com",
+  },
+  {
+    title: "UniKariyerim",
+    description: "Job, internship, and event listings for university students across Turkey. Employers post for free.",
+    tags: ["Platform", "Jobs", "Students"],
+    href: "https://unikariyerim.com",
+  },
+  {
+    title: "GitArena",
+    description: "Fight with commits. Compare GitHub stats. Climb the leaderboard.",
+    tags: ["GitHub", "Gamification", "Leaderboard"],
+    href: "https://gitarena.dev",
   },
   {
     title: "IYTE Kariyer",
@@ -15,16 +28,10 @@ const projects = [
     href: "https://iytekariyer.com",
   },
   {
-    title: "GitArena",
-    description: "Fight with commits. Compare GitHub stats. Climb the leaderboard.",
-    tags: ["GitHub", "Gamification", "Leaderboard"],
-    href: "https://gitarena.vercel.app",
-  },
-  {
-    title: "PetekMind",
-    description: "Private AI that runs on your own computer and works from your phone and laptop. No cloud, no tracking.",
-    tags: ["AI", "Privacy", "Cross-platform"],
-    href: "https://petekmind.com",
+    title: "Aiolos",
+    description: "Wind turbine control dashboard for monitoring and managing turbine performance in real time.",
+    tags: ["Dashboard", "Real-time", "Energy"],
+    href: "https://aiolos.app",
   },
 ]
 
@@ -32,11 +39,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Ege Ünlü",
-  jobTitle: "Frontend Developer",
-  worksFor: {
-    "@type": "Organization",
-    name: "FuEnergy"
-  },
+  jobTitle: "Founder & Software Developer",
   alumniOf: {
     "@type": "EducationalOrganization",
     name: "İzmir Institute of Technology",
@@ -49,7 +52,7 @@ const jsonLd = {
     "https://x.com/egeunluu"
   ],
   image: "https://avatars.githubusercontent.com/u/123566485?v=4",
-  description: "Senior Computer Engineering student at İzmir Institute of Technology. I specialize in UI/UX Design and build scalable websites, dashboards, and mobile apps.",
+  description: "Founder and software developer with a Computer Engineering degree from İzmir Institute of Technology. I specialize in UI/UX Design and build scalable websites, dashboards, and mobile apps.",
   knowsAbout: [
     "React",
     "Next.js", 
@@ -97,6 +100,7 @@ export default function Home() {
             </div>
           </div>
 
+          <GithubStats delay={300 + projects.length * 120} />
         </section>
       </div>
     </main>

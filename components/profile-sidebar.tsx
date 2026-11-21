@@ -40,8 +40,8 @@ export function ProfileSidebar() {
 
       <div className="text-center lg:text-left animate-fade-up" style={delay(100)}>
         <h1 className="text-3xl lg:text-4xl font-bold text-foreground tracking-tight text-balance">{"Ege Ünlü"}</h1>
-        <p className="text-base text-muted-foreground mt-2">Senior CENG Student at IZTECH</p>
-        <p className="text-base text-muted-foreground">Frontend Dev @FuEnergy</p>
+        <p className="text-base text-muted-foreground mt-2">Founder &amp; Software Developer</p>
+        <p className="text-base text-muted-foreground">Computer Engineer, IZTECH '26</p>
       </div>
 
       <p

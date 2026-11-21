@@ -15,10 +15,12 @@ export const viewport: Viewport = {
 }
 
 export const metadata: Metadata = {
-  title: 'Ege Ünlü - Frontend Developer at FuEnergy',
-  description: 'Senior Computer Engineering student at İzmir Institute of Technology. I specialize in UI/UX Design and build scalable websites, dashboards, and mobile apps using React, Next.js, and TypeScript.',
+  title: 'Ege Ünlü - Founder & Software Developer',
+  description: 'Founder and software developer with a Computer Engineering degree from İzmir Institute of Technology. I specialize in UI/UX Design and build scalable websites, dashboards, and mobile apps using React, Next.js, and TypeScript.',
   keywords: [
     'Ege Ünlü',
+    'Software Developer',
+    'Founder',
     'Frontend Developer',
     'React Developer',
     'Next.js Developer',
@@ -27,7 +29,6 @@ export const metadata: Metadata = {
     'Computer Engineering',
     'IYTE',
     'İzmir Institute of Technology',
-    'FuEnergy',
     'React Native',
     'Tailwind CSS',
     'JavaScript',
@@ -50,14 +51,14 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://egeunlu.dev', // Update this with your actual domain
     siteName: 'Ege Ünlü Portfolio',
-    title: 'Ege Ünlü - Frontend Developer at FuEnergy',
-    description: 'Senior Computer Engineering student specializing in UI/UX Design. Building scalable web applications with React, Next.js, and TypeScript.',
+    title: 'Ege Ünlü - Founder & Software Developer',
+    description: 'Founder and software developer, Computer Engineering graduate of İzmir Institute of Technology. Building scalable web and mobile apps with React, Next.js, and TypeScript.',
     images: [
       {
         url: 'https://avatars.githubusercontent.com/u/123566485?v=4',
         width: 460,
         height: 460,
-        alt: 'Ege Ünlü - Frontend Developer',
+        alt: 'Ege Ünlü - Founder & Software Developer',
       },
     ],
   },
@@ -65,8 +66,8 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     site: '@egeunluu',
     creator: '@egeunluu',
-    title: 'Ege Ünlü - Frontend Developer at FuEnergy',
-    description: 'Senior Computer Engineering student specializing in UI/UX Design. Building scalable web applications with React, Next.js, and TypeScript.',
+    title: 'Ege Ünlü - Founder & Software Developer',
+    description: 'Founder and software developer, Computer Engineering graduate of İzmir Institute of Technology. Building scalable web and mobile apps with React, Next.js, and TypeScript.',
     images: ['https://avatars.githubusercontent.com/u/123566485?v=4'],
   },
   robots: {
