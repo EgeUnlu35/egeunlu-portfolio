@@ -32,6 +32,39 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    slug: "marcus-mode",
+    title: "Marcus Mode",
+    description: "A Stoic app blocker for iPhone and Android. Before you open a distracting app, Marcus Aurelius asks why.",
+    tags: ["App blocker", "Stoicism", "Mobile"],
+    href: "https://marcusmode.app",
+    image: "/projects/marcus-mode.webp",
+    seoTitle: "Marcus Mode: Stoic App Blocker for iPhone & Android",
+    seoDescription:
+      "Marcus Mode is a Stoic app blocker for iPhone and Android. Before you open Instagram or TikTok, Marcus Aurelius asks why. Built by Ege Ünlü.",
+    summary:
+      "Marcus Mode is a Stoic app blocker for iPhone and Android. Before you open a distracting app such as Instagram, TikTok or YouTube, Marcus Aurelius asks what you are there to do and how long you need, then gives you a timed pass.",
+    why:
+      "Most app blockers make you wait a few seconds or lock you out completely. Marcus Mode asks for a purpose instead, following a line from Marcus Aurelius's Meditations: “Let no act be done without a purpose.”",
+    features: [
+      "Guards the apps you choose",
+      "Timed passes of 2, 5, 10 or 15 minutes, with the guard back up when they end",
+      "Grows firmer late at night and each time you come back within the hour",
+      "Hard blocks with schedules, daily limits and focus sessions",
+      "Iron Will: a focus session you cannot end early",
+      "Runs on your phone, with no account and no server",
+    ],
+    stack: ["Expo", "React Native", "TypeScript", "Kotlin", "SQLite", "Next.js"],
+    stackNote:
+      "The app is built with Expo and React Native. On Android, a Kotlin service of its own detects guarded apps; on iPhone it uses Apple's Screen Time shields. The website is a Next.js app.",
+    role: "I design and build the iPhone and Android app and the marcusmode.app website.",
+    status: "Coming soon to iPhone and Android. The waitlist is open at marcusmode.app.",
+    schemaType: "SoftwareApplication",
+    applicationCategory: "LifestyleApplication",
+    operatingSystem: "iOS, Android",
+    inLanguage: ["en"],
+    updated: "2026-12-25",
+  },
+  {
     slug: "petekmind",
     title: "PetekMind",
     description: "Private AI that runs on your own computer and works from your phone and laptop. No cloud, no tracking.",
