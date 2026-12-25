@@ -8,6 +8,7 @@
     "nodejs_compat"
   ],
   "workers_dev": true,
+  "routes": [{ "pattern": "egeunlu.dev", "custom_domain": true }],
   "assets": {
     "directory": "./out",
     "not_found_handling": "404-page",
