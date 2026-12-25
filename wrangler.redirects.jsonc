@@ -1,0 +1,14 @@
+// Sends the www address to the site. Deploy: npx wrangler deploy -c wrangler.redirects.jsonc
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "egeunlu-portfolio-redirects",
+  "main": "redirects.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "www.egeunlu.dev",
+      "custom_domain": true
+    }
+  ]
+}

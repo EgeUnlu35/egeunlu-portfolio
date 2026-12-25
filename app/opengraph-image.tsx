@@ -3,6 +3,9 @@ import { join } from "node:path"
 import { ImageResponse } from "next/og"
 import { OG_COLORS, OG_SIZE, loadOgFonts } from "@/lib/og"
 
+// The static export needs this spelled out.
+export const dynamic = "force-static"
+
 // Link preview image (LinkedIn, X, WhatsApp, Slack...). Built once at build time.
 export const alt = "Ege Ünlü - Founder & Software Developer"
 export const size = OG_SIZE

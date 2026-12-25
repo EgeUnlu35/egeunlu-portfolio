@@ -1,5 +1,8 @@
 import { MetadataRoute } from 'next'
 
+// The static export needs this spelled out.
+export const dynamic = "force-static"
+
 export default function robots(): MetadataRoute.Robots {
   const baseUrl = 'https://egeunlu.dev'
 

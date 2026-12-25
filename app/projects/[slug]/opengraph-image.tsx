@@ -2,6 +2,9 @@ import { ImageResponse } from "next/og"
 import { OG_COLORS, OG_SIZE, loadOgFonts } from "@/lib/og"
 import { getProject, projects } from "@/lib/projects"
 
+// The static export needs this spelled out.
+export const dynamic = "force-static"
+
 // Link preview card for each project page, built at build time
 export const alt = "Project by Ege Ünlü"
 export const size = OG_SIZE

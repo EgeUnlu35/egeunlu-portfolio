@@ -1,6 +1,9 @@
 import { MetadataRoute } from 'next'
 import { SITE_URL, projects } from '@/lib/projects'
 
+// The static export needs this spelled out.
+export const dynamic = "force-static"
+
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
