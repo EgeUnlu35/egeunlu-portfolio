@@ -47,10 +47,10 @@ export const projects: Project[] = [
       "Most app blockers make you wait a few seconds or lock you out completely. Marcus Mode asks for a purpose instead, following a line from Marcus Aurelius's Meditations: “Let no act be done without a purpose.”",
     features: [
       "Guards the apps you choose",
-      "Timed passes of 2, 5, 10 or 15 minutes, with the guard back up when they end",
+      "Lets you choose your minutes, from 2 to 30, and steps in again when they run out",
       "Grows firmer late at night and each time you come back within the hour",
-      "Hard blocks with schedules, daily limits and focus sessions",
-      "Iron Will: a focus session you cannot end early",
+      "A hard block of 15 minutes to 2 hours, started by hand or at set hours, that you can choose not to end early",
+      "Daily limits he reminds you of once you reach them",
       "Runs on your phone, with no account and no server",
     ],
     stack: ["Expo", "React Native", "TypeScript", "Kotlin", "SQLite", "Next.js"],
